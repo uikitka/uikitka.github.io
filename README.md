@@ -11,7 +11,7 @@ Production site: `https://uikitka.github.io/`
 | App / Project | Page Type | Live URL | Source File |
 |---|---|---|---|
 | Gas Manager - fuel consumption | Privacy Policy | [Open](https://uikitka.github.io/gas_manager/) | `gas_manager/index.html` |
-| Geometry Solver - Countdown days | Privacy Policy | [Open](https://uikitka.github.io/geometry/) | `geometry/index.html` |
+| Geometry Solver: Calculator | Privacy Policy | [Open](https://uikitka.github.io/geometry/) | `geometry/index.html` |
 | Geometry Solver: Calculator | Support | [Open](https://uikitka.github.io/geometry/support/) | `geometry/support/index.html` |
 | Pastel | Terms & Conditions | [Open](https://uikitka.github.io/pastel/) | `pastel/index.html` |
 | Reckon | Privacy Policy | [Open](https://uikitka.github.io/reckon/) | `reckon/index.html` |
