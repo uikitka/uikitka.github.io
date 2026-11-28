@@ -1,6 +1,6 @@
 # Nikita Marchenko - GitHub Pages Index
 
-Central index of all published policy and legal pages hosted in this repository.
+Central index of all published support, policy and legal pages hosted in this repository.
 
 ## Base URL
 
@@ -12,6 +12,7 @@ Production site: `https://uikitka.github.io/`
 |---|---|---|---|
 | Gas Manager - fuel consumption | Privacy Policy | [Open](https://uikitka.github.io/gas_manager/) | `gas_manager/index.html` |
 | Geometry Solver - Countdown days | Privacy Policy | [Open](https://uikitka.github.io/geometry/) | `geometry/index.html` |
+| Geometry Solver: Calculator | Support | [Open](https://uikitka.github.io/geometry/support/) | `geometry/support/index.html` |
 | Pastel | Terms & Conditions | [Open](https://uikitka.github.io/pastel/) | `pastel/index.html` |
 | Reckon | Privacy Policy | [Open](https://uikitka.github.io/reckon/) | `reckon/index.html` |
 | Time to event - Countdown days | Privacy Policy | [Open](https://uikitka.github.io/time_to_event/) | `time_to_event/index.html` |
@@ -21,6 +22,7 @@ Production site: `https://uikitka.github.io/`
 
 - `gas_manager/` - Gas Manager legal page
 - `geometry/` - Geometry Solver legal page
+- `geometry/support/` - Geometry Solver support page
 - `pastel/` - Pastel terms page
 - `reckon/` - Reckon legal page
 - `time_to_event/` - Time to Event legal page
