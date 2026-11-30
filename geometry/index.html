@@ -67,14 +67,14 @@
       <li>interactions, such as app launches, taps and video views;</li>
       <li>diagnostic data, such as crash logs and performance information.</li>
     </ul>
-    <p>This data is used to show and measure ads, including personalized ads where permitted, to analyze use, to find and fix problems and to help prevent fraud. The advertising software starts after the tracking permission question has been answered. It also starts if you have PRO, although the app does not show ads to PRO users.</p>
+    <p>This data is used to show and measure ads, including personalized ads where permitted, to analyze use, to find and fix problems and to help prevent fraud. Where the law requires it, for example in the European Economic Area, the United Kingdom and Switzerland, a Google consent message asks for your choice first. The advertising software starts only after any required consent step and the tracking permission step. The app does not start it if it knows that you have PRO. If you buy PRO while using the app, software that is already running may continue until you close the app. In earlier versions of the app, no consent message was shown, and the advertising software also started for PRO users.</p>
     <p>Google and other companies involved in showing ads may place and read cookies, or use web beacons, IP addresses and other identifiers, to collect information when ads are shown or opened. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
 
     <h3>Analytics: Google Analytics for Firebase</h3>
     <p>The app is designed to keep analytics collection off unless you allow tracking when iOS asks. When it is on, Google Analytics may collect an app instance identifier, device identifiers (which may include the advertising identifier), device and app information, general location derived from your IP address, sessions, screens viewed, interactions with the app and in-app purchase events. We use this information to understand how the app is used and to improve it.</p>
 
     <h3>Crash reports: Firebase Crashlytics</h3>
-    <p>When the app crashes or has a technical problem, Firebase Crashlytics may collect a crash report. It can include what the app was doing at that moment, the time, the app version, your device model, operating system, memory and storage information, whether the system appears to be modified (jailbroken), and identifiers for the installation and session. We use crash reports to find and fix problems. Crash reports are collected whether or not you allow tracking. Related Firebase components also process basic device and app information to run these services.</p>
+    <p>When the app crashes or has a technical problem, Firebase Crashlytics may collect a crash report. It can include what the app was doing at that moment, the time, the app version, your device model, operating system, memory and storage information, whether the system appears to be modified (jailbroken), and identifiers for the installation and session. We use crash reports to find and fix problems. Sending crash reports is off unless you turn on “Send crash reports” in the app’s Settings. A change applies the next time you open the app, and reports saved while sending is off are deleted instead of being sent later. In earlier versions of the app, which don’t have this switch, crash reports are collected automatically. Related Firebase components also process basic device and app information to run these services.</p>
     <p>For more about Firebase, see <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. Google’s handling of data is also described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
     <h3>Purchases and subscriptions: Apple and Apphud</h3>
@@ -108,10 +108,12 @@
 
     <h2>Your choices and withdrawing consent</h2>
     <ul>
-      <li><strong>Tracking permission.</strong> You can refuse when iOS asks, or change your choice later in the iPhone or iPad Settings app under Privacy &amp; Security, then Tracking. Without permission, apps cannot access your advertising identifier, and analytics collection by Google Analytics is turned off when the app starts. You can still see ads, and the other services described above can still collect data.</li>
+      <li><strong>Tracking permission.</strong> You can refuse when iOS asks, or change your choice later in the iPhone or iPad Settings app under Privacy &amp; Security, then Tracking. Without permission, apps cannot access your advertising identifier, and analytics collection by Google Analytics is turned off when the app starts. You can still see ads, and other services described above can still collect data. If you have just refused consent in the Google consent message, the app does not also ask for tracking permission.</li>
+      <li><strong>Ad consent.</strong> Where a consent message applies to you, you can change or withdraw your choice at any time using “Ad privacy choices” in the app’s Settings.</li>
+      <li><strong>Crash reports.</strong> You can turn “Send crash reports” on or off in the app’s Settings at any time. The change applies the next time you open the app.</li>
       <li><strong>Ads.</strong> PRO removes the ads shown in the app. As explained above, it does not stop all data collection by third-party software.</li>
       <li><strong>Google ads.</strong> You can manage ad personalization for your Google Account in <a href="https://myadcenter.google.com">My Ad Center</a>.</li>
-      <li><strong>Stopping collection.</strong> The app has no separate switch for crash reports or subscription service data. To stop further collection by the app, stop using it and delete it from your device.</li>
+      <li><strong>Stopping collection.</strong> The app has no separate switch for subscription service data. To stop all further collection by the app, stop using it and delete it from your device.</li>
     </ul>
     <p>Deleting the app does not cancel a subscription and does not automatically delete data already received by third-party services.</p>
 
